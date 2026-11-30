@@ -145,10 +145,7 @@ Try{
     $ModulePsd1 = Join-Path -Path $ModulePath -ChildPath "$ModuleName.psd1"
 
         if (Test-Path -Path $ModulePsd1 ) {
-<<<<<<< HEAD
             if ($PSEdition -eq 'Desktop') { $global:MaximumFunctionCount = 32768; $global:MaximumAliasCount = 32768 }
-=======
->>>>>>> 2ddf64ea94a332de53a252eb8ebd156e30ca095c
             Import-Module -Name $ModulePsd1 -Force -Verbose:$false
             $Commands = Get-Command -Module $ModuleName -ErrorAction Stop | Where-Object {$_.CommandType -eq 'Function'} | Sort-Object Name
         }
@@ -209,7 +206,11 @@ $DownloadLink = "$GitHubPageUri/docs/cab"
     $NewContent | Set-Content -Path $ModulePage
 
     #Adjust module description
-    $ModuleDescription = 'This PowerShell module installs & imports every PowerShell wrapper that is listed in its RequiredModules (Celerium.Auvik, Celerium.DattoBCDR, Celerium.DattoRMM, Celerium.ITGlue, & Celerium.RocketCyber) so that every function of every wrapper is available after a single import. The functions below are the commands of the Celerium module itself, the commands of the wrappers are documented by their own projects.'
+    #Read the wrapper names from the manifest so the description never goes stale, entries are either a name or a hashtable with ModuleName
+    $RequiredNames  = @( (Import-PowerShellDataFile -Path $ModulePsd1).RequiredModules | ForEach-Object { if ($_ -is [hashtable]) { $_.ModuleName } else { $_ } } )
+    $RequiredList   = if ($RequiredNames.Count -gt 1) { ($RequiredNames[0..($RequiredNames.Count - 2)] -join ', ') + ', & ' + $RequiredNames[-1] } else { $RequiredNames -join '' }
+
+    $ModuleDescription = "This PowerShell module installs & imports every PowerShell wrapper that is listed in its RequiredModules ($RequiredList) so that every function of every wrapper is available after a single import. The functions below are the commands of the Celerium module itself, the commands of the wrappers are documented by their own projects."
 
     $Content = Get-Content -Path $ModulePage -Raw
     [regex]$UpdateDescription = "{{ Fill in the Description }}"

@@ -61,16 +61,16 @@ The Celerium module installs & imports every PowerShell wrapper that is listed i
 | Celerium.AutoTask    | PowerShell wrapper for the [Autotask API](https://autotask.net/help/developerhelp/Content/APIs/REST/REST_API_Home.htm) | [![PoshGallery_Version][PoshGallery_Version-shield-AutoTask]][PoshGallery_Version-url-AutoTask] | [GitHub Pages](https://celerium.github.io/Celerium.AutoTask/) |
 | Celerium.Auvik       | PowerShell wrapper for the [Auvik API](https://auvikapi.us1.my.auvik.com/docs) | [![PoshGallery_Version][PoshGallery_Version-shield-Auvik]][PoshGallery_Version-url-Auvik] | [GitHub Pages](https://celerium.github.io/Celerium.Auvik/) |
 | Celerium.DattoBCDR   | PowerShell wrapper for the [DattoBCDR API](https://celerium.github.io/Celerium.DattoBCDR/) | [![PoshGallery_Version][PoshGallery_Version-shield-DattoBCDR]][PoshGallery_Version-url-DattoBCDR] | [GitHub Pages](https://celerium.github.io/Celerium.DattoBCDR/) |
-| Celerium.DattoEDR    | PowerShell wrapper for the Datto EDR API | [![PoshGallery_Version][PoshGallery_Version-shield-DattoEDR]][PoshGallery_Version-url-DattoEDR] | [GitHub Pages](https://celerium.github.io/Celerium.DattoEDR/) |
+| Celerium.DattoEDR    | PowerShell wrapper for the [Datto EDR API](https://github.com/Celerium/Celerium.DattoEDR/blob/main/docs/DattoEDR-1.0.0.json) | [![PoshGallery_Version][PoshGallery_Version-shield-DattoEDR]][PoshGallery_Version-url-DattoEDR] | [GitHub Pages](https://celerium.github.io/Celerium.DattoEDR/) |
 | Celerium.DattoRMM    | PowerShell wrapper for the [DattoRMM API](https://rmm.datto.com/help/en/Content/2SETUP/APIv2.htm) | [![PoshGallery_Version][PoshGallery_Version-shield-DattoRMM]][PoshGallery_Version-url-DattoRMM] | [GitHub Pages](https://celerium.github.io/Celerium.DattoRMM/) |
 | Celerium.GitHub      | PowerShell wrapper for the [GitHub API](https://docs.github.com/en/rest) | [![PoshGallery_Version][PoshGallery_Version-shield-GitHub]][PoshGallery_Version-url-GitHub] | [GitHub Pages](https://celerium.github.io/Celerium.GitHub/) |
-| Celerium.Inky        | PowerShell wrapper for the Inky API | [![PoshGallery_Version][PoshGallery_Version-shield-Inky]][PoshGallery_Version-url-Inky] | [GitHub Pages](https://celerium.github.io/Celerium.Inky/) |
+| Celerium.Inky        | PowerShell wrapper for the [Inky API](https://docs.inkyphishfence.com/api) | [![PoshGallery_Version][PoshGallery_Version-shield-Inky]][PoshGallery_Version-url-Inky] | [GitHub Pages](https://celerium.github.io/Celerium.Inky/) |
 | Celerium.ITGlue      | PowerShell wrapper for the [ITGlue API](https://api.itglue.com/developer) | [![PoshGallery_Version][PoshGallery_Version-shield-ITGlue]][PoshGallery_Version-url-ITGlue] | [GitHub Pages](https://celerium.github.io/Celerium.ITGlue/) |
-| Celerium.KQM         | PowerShell wrapper for the Kaseya Quote Manager (KQM) API | [![PoshGallery_Version][PoshGallery_Version-shield-KQM]][PoshGallery_Version-url-KQM] | [GitHub Pages](https://celerium.github.io/Celerium.KQM/) |
-| Celerium.MyITProcess | PowerShell wrapper for the MyITProcess API | [![PoshGallery_Version][PoshGallery_Version-shield-MyITProcess]][PoshGallery_Version-url-MyITProcess] | [GitHub Pages](https://celerium.github.io/Celerium.MyITProcess/) |
+| Celerium.KQM         | PowerShell wrapper for the [Kaseya Quote Manager (KQM) API](https://api.kaseyaquotemanager.com/docs/index.html) | [![PoshGallery_Version][PoshGallery_Version-shield-KQM]][PoshGallery_Version-url-KQM] | [GitHub Pages](https://celerium.github.io/Celerium.KQM/) |
+| Celerium.MyITProcess | PowerShell wrapper for the [MyITProcess API](https://reporting.live.myitprocess.com/index.html) | [![PoshGallery_Version][PoshGallery_Version-shield-MyITProcess]][PoshGallery_Version-url-MyITProcess] | [GitHub Pages](https://celerium.github.io/Celerium.MyITProcess/) |
 | Celerium.RocketCyber | PowerShell wrapper for the [RocketCyber API](https://api-doc.rocketcyber.com/#intro) | [![PoshGallery_Version][PoshGallery_Version-shield-RocketCyber]][PoshGallery_Version-url-RocketCyber] | [GitHub Pages](https://celerium.github.io/Celerium.RocketCyber/) |
-| Celerium.SentinelOne | PowerShell wrapper for the SentinelOne API | [![PoshGallery_Version][PoshGallery_Version-shield-SentinelOne]][PoshGallery_Version-url-SentinelOne] | [GitHub Pages](https://celerium.github.io/Celerium.SentinelOne/) |
-| Celerium.vPenTest    | PowerShell wrapper for the vPenTest API | [![PoshGallery_Version][PoshGallery_Version-shield-vPenTest]][PoshGallery_Version-url-vPenTest] | [GitHub Pages](https://celerium.github.io/Celerium.vPenTest/) |
+| Celerium.SentinelOne | PowerShell wrapper for the [SentinelOne API](https://github.com/Celerium/Celerium.SentinelOne) | [![PoshGallery_Version][PoshGallery_Version-shield-SentinelOne]][PoshGallery_Version-url-SentinelOne] | [GitHub Pages](https://celerium.github.io/Celerium.SentinelOne/) |
+| Celerium.vPenTest    | PowerShell wrapper for the [vPenTest API](https://app.vpentest.io/api/v3/docs) | [![PoshGallery_Version][PoshGallery_Version-shield-vPenTest]][PoshGallery_Version-url-vPenTest] | [GitHub Pages](https://celerium.github.io/Celerium.vPenTest/) |
 
 - :book: **Celerium** project documentation can be found on [Github Pages](https://celerium.github.io/Celerium-PowerShell/)
 - :information_source: The wrappers are listed in the `RequiredModules` of the module manifest, so installing Celerium from the PowerShell Gallery installs them too.
@@ -102,7 +102,6 @@ Install-Module -Name Celerium
 - :information_source: The published module is also downloaded & imported every week on all of them by the [Gallery check workflow](https://github.com/Celerium/Celerium-PowerShell/blob/main/.github/workflows/gallery-check.yml), which also verifies that the `RequiredModules` are the latest versions in the PowerShell Gallery.
 - :information_source: If PowerShellGet is unavailable, you can manually download the *main* branch and place the latest version of *Celerium* from the build folder, together with the wrapper modules, into the *(default)* `C:\Program Files\WindowsPowerShell\Modules` folder.
 
-<<<<<<< HEAD
 - :warning: Windows PowerShell 5.1 only allows 4096 functions & aliases per session by default and the wrapper modules expose more than that together. Raise the limits before importing, PowerShell 7+ has no limit & does not need this. Add the two lines to your profile to make it permanent.
 
 ```posh
@@ -110,9 +109,6 @@ Install-Module -Name Celerium
 $MaximumFunctionCount = 32768
 $MaximumAliasCount    = 32768
 
-=======
-```posh
->>>>>>> 2ddf64ea94a332de53a252eb8ebd156e30ca095c
 Import-Module -Name Celerium
 
 # Every wrapper is loaded

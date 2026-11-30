@@ -56,7 +56,6 @@ function Import-TestModule {
     $ModulePath = Get-TestModulePath -ModuleName $ModuleName -Version $Version -BuildTarget $BuildTarget
     $ModulePsd1 = Join-Path -Path $ModulePath -ChildPath "$ModuleName.psd1"
 
-<<<<<<< HEAD
     # Windows PowerShell 5.1 stops at 4096 functions & aliases, the wrapper modules expose more than that together
     # PowerShell 7+ has no limit, the variables are only read by Windows PowerShell
     if ($PSEdition -eq 'Desktop') {
@@ -64,8 +63,6 @@ function Import-TestModule {
         $global:MaximumAliasCount       = 32768
     }
 
-=======
->>>>>>> 2ddf64ea94a332de53a252eb8ebd156e30ca095c
     Remove-TestModule -ModuleName $ModuleName
 
     Import-Module -Name $ModulePsd1 -Force -ErrorAction Stop *> $null
