@@ -56,33 +56,24 @@ nav_order: 1
 
 The Celerium module installs & imports every PowerShell wrapper that is listed in the `RequiredModules` of its manifest. After `Import-Module -Name Celerium` every function of every wrapper is available.
 
-| Module               | Description                                                                         | PowerShell Gallery                                                                                                  | Documentation                                                       |
-|----------------------|-------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------|
-| Celerium.AutoTask    | PowerShell wrapper for the [Autotask API](https://autotask.net/help/developerhelp/Content/APIs/REST/REST_API_Home.htm) | [![PoshGallery_Version][PoshGallery_Version-shield-AutoTask]][PoshGallery_Version-url-AutoTask] | [GitHub Pages](https://celerium.github.io/Celerium.AutoTask/) |
-| Celerium.Auvik       | PowerShell wrapper for the [Auvik API](https://auvikapi.us1.my.auvik.com/docs) | [![PoshGallery_Version][PoshGallery_Version-shield-Auvik]][PoshGallery_Version-url-Auvik] | [GitHub Pages](https://celerium.github.io/Celerium.Auvik/) |
-| Celerium.DattoBCDR   | PowerShell wrapper for the [DattoBCDR API](https://celerium.github.io/Celerium.DattoBCDR/) | [![PoshGallery_Version][PoshGallery_Version-shield-DattoBCDR]][PoshGallery_Version-url-DattoBCDR] | [GitHub Pages](https://celerium.github.io/Celerium.DattoBCDR/) |
-| Celerium.DattoEDR    | PowerShell wrapper for the [Datto EDR API](https://github.com/Celerium/Celerium.DattoEDR/blob/main/docs/DattoEDR-1.0.0.json) | [![PoshGallery_Version][PoshGallery_Version-shield-DattoEDR]][PoshGallery_Version-url-DattoEDR] | [GitHub Pages](https://celerium.github.io/Celerium.DattoEDR/) |
-| Celerium.DattoRMM    | PowerShell wrapper for the [DattoRMM API](https://rmm.datto.com/help/en/Content/2SETUP/APIv2.htm) | [![PoshGallery_Version][PoshGallery_Version-shield-DattoRMM]][PoshGallery_Version-url-DattoRMM] | [GitHub Pages](https://celerium.github.io/Celerium.DattoRMM/) |
-| Celerium.GitHub      | PowerShell wrapper for the [GitHub API](https://docs.github.com/en/rest) | [![PoshGallery_Version][PoshGallery_Version-shield-GitHub]][PoshGallery_Version-url-GitHub] | [GitHub Pages](https://celerium.github.io/Celerium.GitHub/) |
-| Celerium.Inky        | PowerShell wrapper for the [Inky API](https://docs.inkyphishfence.com/api) | [![PoshGallery_Version][PoshGallery_Version-shield-Inky]][PoshGallery_Version-url-Inky] | [GitHub Pages](https://celerium.github.io/Celerium.Inky/) |
-| Celerium.ITGlue      | PowerShell wrapper for the [ITGlue API](https://api.itglue.com/developer) | [![PoshGallery_Version][PoshGallery_Version-shield-ITGlue]][PoshGallery_Version-url-ITGlue] | [GitHub Pages](https://celerium.github.io/Celerium.ITGlue/) |
-| Celerium.KQM         | PowerShell wrapper for the [Kaseya Quote Manager (KQM) API](https://api.kaseyaquotemanager.com/docs/index.html) | [![PoshGallery_Version][PoshGallery_Version-shield-KQM]][PoshGallery_Version-url-KQM] | [GitHub Pages](https://celerium.github.io/Celerium.KQM/) |
+| Module | Description | PowerShell Gallery | Documentation |
+| ---------------------- | ------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------- |
+| Celerium.AutoTask | PowerShell wrapper for the [Autotask API](https://autotask.net/help/developerhelp/Content/APIs/REST/REST_API_Home.htm) | [![PoshGallery_Version][PoshGallery_Version-shield-AutoTask]][PoshGallery_Version-url-AutoTask] | [GitHub Pages](https://celerium.github.io/Celerium.AutoTask/) |
+| Celerium.Auvik | PowerShell wrapper for the [Auvik API](https://auvikapi.us1.my.auvik.com/docs) | [![PoshGallery_Version][PoshGallery_Version-shield-Auvik]][PoshGallery_Version-url-Auvik] | [GitHub Pages](https://celerium.github.io/Celerium.Auvik/) |
+| Celerium.DattoBCDR | PowerShell wrapper for the [DattoBCDR API](https://celerium.github.io/Celerium.DattoBCDR/) | [![PoshGallery_Version][PoshGallery_Version-shield-DattoBCDR]][PoshGallery_Version-url-DattoBCDR] | [GitHub Pages](https://celerium.github.io/Celerium.DattoBCDR/) |
+| Celerium.DattoEDR | PowerShell wrapper for the [Datto EDR API](https://github.com/Celerium/Celerium.DattoEDR/blob/main/docs/DattoEDR-1.0.0.json) | [![PoshGallery_Version][PoshGallery_Version-shield-DattoEDR]][PoshGallery_Version-url-DattoEDR] | [GitHub Pages](https://celerium.github.io/Celerium.DattoEDR/) |
+| Celerium.DattoRMM | PowerShell wrapper for the [DattoRMM API](https://rmm.datto.com/help/en/Content/2SETUP/APIv2.htm) | [![PoshGallery_Version][PoshGallery_Version-shield-DattoRMM]][PoshGallery_Version-url-DattoRMM] | [GitHub Pages](https://celerium.github.io/Celerium.DattoRMM/) |
+| Celerium.GitHub | PowerShell wrapper for the [GitHub API](https://docs.github.com/en/rest) | [![PoshGallery_Version][PoshGallery_Version-shield-GitHub]][PoshGallery_Version-url-GitHub] | [GitHub Pages](https://celerium.github.io/Celerium.GitHub/) |
+| Celerium.Inky | PowerShell wrapper for the [Inky API](https://docs.inkyphishfence.com/api) | [![PoshGallery_Version][PoshGallery_Version-shield-Inky]][PoshGallery_Version-url-Inky] | [GitHub Pages](https://celerium.github.io/Celerium.Inky/) |
+| Celerium.ITGlue | PowerShell wrapper for the [ITGlue API](https://api.itglue.com/developer) | [![PoshGallery_Version][PoshGallery_Version-shield-ITGlue]][PoshGallery_Version-url-ITGlue] | [GitHub Pages](https://celerium.github.io/Celerium.ITGlue/) |
+| Celerium.KQM | PowerShell wrapper for the [Kaseya Quote Manager (KQM) API](https://api.kaseyaquotemanager.com/docs/index.html) | [![PoshGallery_Version][PoshGallery_Version-shield-KQM]][PoshGallery_Version-url-KQM] | [GitHub Pages](https://celerium.github.io/Celerium.KQM/) |
 | Celerium.MyITProcess | PowerShell wrapper for the [MyITProcess API](https://reporting.live.myitprocess.com/index.html) | [![PoshGallery_Version][PoshGallery_Version-shield-MyITProcess]][PoshGallery_Version-url-MyITProcess] | [GitHub Pages](https://celerium.github.io/Celerium.MyITProcess/) |
 | Celerium.RocketCyber | PowerShell wrapper for the [RocketCyber API](https://api-doc.rocketcyber.com/#intro) | [![PoshGallery_Version][PoshGallery_Version-shield-RocketCyber]][PoshGallery_Version-url-RocketCyber] | [GitHub Pages](https://celerium.github.io/Celerium.RocketCyber/) |
 | Celerium.SentinelOne | PowerShell wrapper for the [SentinelOne API](https://github.com/Celerium/Celerium.SentinelOne) | [![PoshGallery_Version][PoshGallery_Version-shield-SentinelOne]][PoshGallery_Version-url-SentinelOne] | [GitHub Pages](https://celerium.github.io/Celerium.SentinelOne/) |
-| Celerium.vPenTest    | PowerShell wrapper for the [vPenTest API](https://app.vpentest.io/api/v3/docs) | [![PoshGallery_Version][PoshGallery_Version-shield-vPenTest]][PoshGallery_Version-url-vPenTest] | [GitHub Pages](https://celerium.github.io/Celerium.vPenTest/) |
+| Celerium.vPenTest | PowerShell wrapper for the [vPenTest API](https://app.vpentest.io/api/v3/docs) | [![PoshGallery_Version][PoshGallery_Version-shield-vPenTest]][PoshGallery_Version-url-vPenTest] | [GitHub Pages](https://celerium.github.io/Celerium.vPenTest/) |
 
 - :book: **Celerium** project documentation can be found on [Github Pages](https://celerium.github.io/Celerium-PowerShell/)
 - :information_source: The wrappers are listed in the `RequiredModules` of the module manifest, so installing Celerium from the PowerShell Gallery installs them too.
-
-In order to maintain PowerShell best practices, only approved verbs are used and PowerShell's `verb-noun` nomenclature is respected. The commands, parameters, & variables of this module use PascalCase and every command is prefixed with `Celerium` in an attempt to prevent naming problems.
-
-| HTTP method | Verb      | Example                  |
-|-------------|-----------|--------------------------|
-| GET         | `Get-`    | `Get-CeleriumCommand`    |
-| POST        | `New-`    | `New-Celerium*`          |
-| PUT\PATCH   | `Set-`    | `Set-Celerium*`          |
-| DELETE      | `Remove-` | `Remove-Celerium*`       |
 
 - All commands, parameters, & variables use PascalCase
 - Every function (public & private) is exposed when the module is imported and has a short alias, `cl` for the commands of this module (`Get-clCommand`)
@@ -176,8 +167,6 @@ The [Update required modules](https://github.com/Celerium/Celerium-PowerShell/bl
 2. Builds & tests the module
 3. Commits the change to the *main* branch
 4. Publishes the new version of Celerium to the PowerShell Gallery
-
-The workflow needs the `PSGALLERY_API_KEY` repository secret to publish.
 
 ### Development
 
