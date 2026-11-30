@@ -4,7 +4,7 @@ parent: Home
 nav_order: 3
 ---
 
-[Source Contributing Guide](https://github.com/Celerium/Celerium-PowerShell/blob/master/.github/CONTRIBUTING.md)
+[Source Contributing Guide](https://github.com/Celerium/Celerium-PowerShell/blob/main/.github/CONTRIBUTING.md)
 
 ---
 
@@ -29,6 +29,19 @@ nav_order: 3
 * Create a branch and start working on your new feature, following feedback from the community.
 
 * Once the new feature is ready, submit a pull request. If the feature is accepted and has passed all CI testing, the pull request will be approved.
+
+## **Testing your changes locally**
+
+From the root of the repository run the following before opening a pull request:
+
+```powershell
+./build/Install-Prerequisites.ps1
+./build/Invoke-PesterTests.ps1 -Version 1.0.0 -BuildTarget notBuilt
+./build/Invoke-ModuleBuild.ps1 -Version 1.0.0
+./build/Invoke-PesterTests.ps1 -Version 1.0.0 -BuildTarget built
+```
+
+The same steps are run on Windows PowerShell 5.1, & PowerShell 7+ on Windows, Linux, & macOS by the GitHub Actions CI workflow. Please keep to the conventions of the project: approved verbs (`Get-`, `New-`, `Set-`, `Remove-`), PascalCase for commands, parameters, & variables, and every function (public & private) needs comment based help, a short alias, & an entry in the module manifest.
 
 Thanks! :heart:
 

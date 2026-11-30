@@ -16,7 +16,7 @@ The lead maintainer will acknowledge your email within a reasonable amount of ti
 - "Celerium" will audit code to find any potential similar problems.
 - "Celerium" will prepare fixes for all releases still under maintenance. These fixes will be released as fast as possible.
 
-Report security bugs in third-party modules to the person or team maintaining the module.
+Report security bugs in the required wrapper modules (Celerium.Auvik, Celerium.DattoBCDR, Celerium.DattoRMM, Celerium.ITGlue, & Celerium.RocketCyber) to their own projects and report security bugs in other third-party modules to the person or team maintaining the module.
 
 - **SECURITY DISCLOSURE**:
 

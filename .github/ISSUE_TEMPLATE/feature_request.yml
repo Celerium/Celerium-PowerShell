@@ -9,16 +9,23 @@ body:
     id: ReadME
     attributes:
       label: Project README
-      description: "[Project README](https://github.com/Celerium/Celerium-PowerShell/blob/master/README.md)"
+      description: "[Project README](https://github.com/Celerium/Celerium-PowerShell/blob/main/README.md)"
       options:
         - label: "Have you read the projects README?"
   - type: checkboxes
     id: WebDocumentation
     attributes:
       label: Online Documentation
-      description: "[Online Documentation](https://Celerium.github.io/Celerium/)"
+      description: "[Online Documentation](https://celerium.github.io/Celerium-PowerShell/)"
       options:
         - label: "Have you read the online documentation"
+  - type: checkboxes
+    id: PowerShellHelp
+    attributes:
+      label: PowerShell Help
+      description: "Get-Help Get-CeleriumCommand -Full"
+      options:
+        - label: "Have you read the help output?"
   - type: textarea
     id: NewFeature
     attributes:

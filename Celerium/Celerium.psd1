@@ -9,10 +9,10 @@
 @{
 
     # Script module or binary module file associated with this manifest
-    # RootModule = 'Celerium.psm1'
+    RootModule = 'Celerium.psm1'
 
     # Version number of this module.
-    ModuleVersion = '1.8.0'
+    ModuleVersion = '2.0.0'
 
     # ID used to uniquely identify this module
     GUID = 'c1b1c1e0-0ba5-4c69-bd92-393d69d10a62'
@@ -24,10 +24,10 @@
     CompanyName = 'Celerium'
 
     # Description of the functionality provided by this module
-    Description = 'Celerium PowerShell - A collection of modules, functions, scripts, and more to help automate, audit, and manage your IT environment.'
+    Description = 'Celerium PowerShell - Installs & imports every Celerium PowerShell wrapper (AutoTask, Auvik, DattoBCDR, DattoEDR, DattoRMM, GitHub, Inky, ITGlue, KQM, MyITProcess, RocketCyber, SentinelOne, & vPenTest) so that every function of every wrapper is available after a single import. Supports Windows PowerShell 5.1 and PowerShell 7+ on Windows, Linux, & macOS'
 
     # Copyright information of this module
-    Copyright = 'https://github.com/Celerium/Celerium-PowerShell/blob/master/LICENSE'
+    Copyright = 'https://github.com/Celerium/Celerium-PowerShell/blob/main/LICENSE'
 
     # Minimum version of the Windows PowerShell engine required by this module
     PowerShellVersion = '5.1'
@@ -48,12 +48,21 @@
     # ProcessorArchitecture = ''
 
     # Modules that must be imported into the global environment prior to importing this module
+    # The ModuleVersion of each module is updated automatically when a new version is released to the PowerShell Gallery
     RequiredModules = @(
-        @{ ModuleName = 'Celerium.Auvik';       ModuleVersion = '1.2.0'; Guid = 'c4624e25-e787-48eb-a8d5-a4c8e287412f' },
-        @{ ModuleName = 'Celerium.DattoBCDR';   ModuleVersion = '1.0.0'; Guid = 'c128e2d8-4d4c-48cc-8a9b-12457e57d1dd' },
-        @{ ModuleName = 'Celerium.DattoRMM';    ModuleVersion = '1.1.1'; Guid = 'c2d6db6b-874b-49ec-b9d9-ec5db3f141a9' },
-        @{ ModuleName = 'Celerium.ITGlue';      ModuleVersion = '1.2.0'; Guid = 'ce707f0f-1969-4192-a08b-80f62be28f2f' },
-        @{ ModuleName = 'Celerium.RocketCyber'; ModuleVersion = '1.1.0'; Guid = 'cba0c431-1670-43d7-a2db-4ab683da7dcb' }
+        @{ ModuleName = 'Celerium.AutoTask';    ModuleVersion = '2.0.0'; Guid = 'c12a74ed-2a5a-4ae3-9b41-991f996e15d6' },
+        @{ ModuleName = 'Celerium.Auvik';       ModuleVersion = '2.0.0'; Guid = 'c12d0f6b-e5fa-476f-b3cc-88bac180a278' },
+        @{ ModuleName = 'Celerium.DattoBCDR';   ModuleVersion = '2.0.0'; Guid = 'c128e2d8-4d4c-48cc-8a9b-12457e57d1dd' },
+        @{ ModuleName = 'Celerium.DattoEDR';    ModuleVersion = '1.0.0'; Guid = 'c121eb02-9d6a-4410-8fe6-007cb608f5a9' },
+        @{ ModuleName = 'Celerium.DattoRMM';    ModuleVersion = '2.0.0'; Guid = 'c1238a55-dc4c-4069-93b5-bab2d3690076' },
+        @{ ModuleName = 'Celerium.GitHub';      ModuleVersion = '1.0.1'; Guid = 'c12e820a-225b-482d-962f-bc47f7717f90' },
+        @{ ModuleName = 'Celerium.Inky';        ModuleVersion = '1.0.0'; Guid = 'c123060b-6714-42f8-ba52-7ca4eb994b2f' },
+        @{ ModuleName = 'Celerium.ITGlue';      ModuleVersion = '2.0.0'; Guid = 'c12ef5cf-ecf9-4c9f-b9e1-fa2387fdc586' },
+        @{ ModuleName = 'Celerium.KQM';         ModuleVersion = '1.0.0'; Guid = 'c12789c3-8d8a-4e40-a1f1-7ba1fda4db69' },
+        @{ ModuleName = 'Celerium.MyITProcess'; ModuleVersion = '1.0.0'; Guid = 'c126d9ca-1e95-4e43-8000-078d76c81f29' },
+        @{ ModuleName = 'Celerium.RocketCyber'; ModuleVersion = '2.0.0'; Guid = 'c120999c-013c-4aca-8d8b-43bbba7c9a40' },
+        @{ ModuleName = 'Celerium.SentinelOne'; ModuleVersion = '1.0.0'; Guid = 'c12f2a20-3350-46d5-ae20-68db5d56dcf2' },
+        @{ ModuleName = 'Celerium.vPenTest';    ModuleVersion = '1.0.0'; Guid = 'c1280c28-87ca-4adc-a136-ed65064e6635' }
     )
 
     # Assemblies that must be loaded prior to importing this module
@@ -69,19 +78,28 @@
     # FormatsToProcess = @()
 
     # Modules to import as nested modules of the module specified in RootModule/ModuleToProcess
-    # NestedModules = @()
+    NestedModules = @(
+                    'Private/Dependencies/Get-CeleriumDependency.ps1',
+                    'Public/Commands/Get-CeleriumCommand.ps1'
+    )
 
     # Functions to export from this module, for best performance, do not use wildcards and do not delete the entry, use an empty array if there are no functions to export.
-    FunctionsToExport = @()
+    FunctionsToExport = @(
+        'Get-CeleriumDependency',
+        'Get-CeleriumCommand'
+    )
 
     # Cmdlets to export from this module
     CmdletsToExport = @()
 
     # Variables to export from this module
-    # VariablesToExport = @()
+    VariablesToExport = @()
 
     # Aliases to export from this module
-    AliasesToExport = @()
+    AliasesToExport = @(
+        'Get-clDependency',
+        'Get-clCommand'
+    )
 
     # List of all modules packaged with this module
     # ModuleList = @()
@@ -89,15 +107,15 @@
     # List of all files packaged with this module
     # FileList = @()
 
-    # Private data to pass to the module specified in RootModule/ModuleToProcess.
+    # Private data to pass to the module specified in RootModule/ModuleToProcess
     PrivateData = @{
         PSData = @{
 
             # Tags applied to this module. These help with module discovery in online galleries.
-            Tags = @('API', 'PowerShell', 'Windows', 'MacOS', 'Linux', 'PSEdition_Desktop', 'PSEdition_Core', 'Celerium')
+            Tags = @('Celerium', 'AutoTask', 'Auvik', 'DattoBCDR', 'DattoEDR', 'DattoRMM', 'GitHub', 'Inky', 'ITGlue', 'KQM', 'MyITProcess', 'RocketCyber', 'SentinelOne', 'vPenTest', 'Rollup', 'API', 'PowerShell', 'Windows', 'MacOS', 'Linux', 'PSEdition_Desktop', 'PSEdition_Core')
 
             # A URL to the license for this module.
-            LicenseUri = 'https://github.com/Celerium/Celerium-PowerShell/blob/master/LICENSE'
+            LicenseUri = 'https://github.com/Celerium/Celerium-PowerShell/blob/main/LICENSE'
 
             # A URL to the main website for this project.
             ProjectUri = 'https://github.com/Celerium/Celerium-PowerShell'
@@ -106,10 +124,10 @@
             IconUri = 'https://raw.githubusercontent.com/Celerium/Celerium-PowerShell/refs/heads/main/.github/images/PoSHGallery_PowerShell.png'
 
             # ReleaseNotes of this module
-            ReleaseNotes = 'https://github.com/Celerium/Celerium-PowerShell/blob/master/README.md'
+            ReleaseNotes = 'https://github.com/Celerium/Celerium-PowerShell/blob/main/README.md'
 
             # Identifies the module as a prerelease version in online galleries.
-            #PreRelease = '-BETA'
+            # PreRelease = '-BETA'
 
             # Indicate whether the module requires explicit user acceptance for install, update, or save.
             RequireLicenseAcceptance = $false

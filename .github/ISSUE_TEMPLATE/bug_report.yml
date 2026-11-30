@@ -65,7 +65,7 @@ body:
       description: Please share additional details about your environment.
       value: "$PSversionTable
 
-        Get-Package -Name Celerium | Select-Object Name,Version,Source,ProviderName
+        Get-Module -Name Celerium* -ListAvailable | Select-Object Name,Version,Path
 
         Get-ComputerInfo -Property @(
         'OsName',
@@ -82,7 +82,7 @@ body:
     id: terms
     attributes:
       label: Code of Conduct
-      description: By submitting this issue, you agree to follow our [Code of Conduct](https://github.com/Celerium/Celerium-PowerShell/blob/master/.github/CODE_OF_CONDUCT.md)
+      description: By submitting this issue, you agree to follow our [Code of Conduct](https://github.com/Celerium/Celerium-PowerShell/blob/main/.github/CODE_OF_CONDUCT.md)
       options:
         - label: I agree to follow this project's Code of Conduct
           required: true
