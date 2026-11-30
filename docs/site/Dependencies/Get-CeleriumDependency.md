@@ -34,8 +34,8 @@ such as ITGlue for Celerium.ITGlue
 Get-CeleriumDependency
 ```
 
-Returns the Celerium.Auvik, Celerium.DattoBCDR, Celerium.DattoRMM, Celerium.ITGlue, &
-Celerium.RocketCyber modules
+Returns every module that is listed in the RequiredModules of the manifest,
+such as Celerium.Auvik, Celerium.DattoRMM, & Celerium.ITGlue
 
 ### EXAMPLE 2
 ```powershell
