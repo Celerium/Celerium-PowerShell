@@ -9,7 +9,11 @@ Locale: en-US
 
 # Celerium Module
 ## Description
+<<<<<<< HEAD
 This PowerShell module installs & imports every PowerShell wrapper that is listed in its RequiredModules (Celerium.AutoTask, Celerium.Auvik, Celerium.DattoBCDR, Celerium.DattoEDR, Celerium.DattoRMM, Celerium.GitHub, Celerium.Inky, Celerium.ITGlue, Celerium.KQM, Celerium.MyITProcess, Celerium.RocketCyber, Celerium.SentinelOne, & Celerium.vPenTest) so that every function of every wrapper is available after a single import. The functions below are the commands of the Celerium module itself, the commands of the wrappers are documented by their own projects.
+=======
+This PowerShell module installs & imports every PowerShell wrapper that is listed in its RequiredModules (Celerium.Auvik, Celerium.DattoBCDR, Celerium.DattoRMM, Celerium.ITGlue, & Celerium.RocketCyber) so that every function of every wrapper is available after a single import. The functions below are the commands of the Celerium module itself, the commands of the wrappers are documented by their own projects.
+>>>>>>> 2ddf64ea94a332de53a252eb8ebd156e30ca095c
 
 ## Celerium Cmdlets
 ### [Get-CeleriumCommand](site/Commands/Get-CeleriumCommand.md)

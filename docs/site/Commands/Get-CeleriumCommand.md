@@ -23,8 +23,14 @@ Get-CeleriumCommand [[-Api] <String>] [[-Name] <String[]>] [[-Verb] <String[]>]
 ## DESCRIPTION
 The Get-CeleriumCommand cmdlet lists the functions that are exposed by the
 modules listed in the RequiredModules of the Celerium manifest
+<<<<<<< HEAD
 (Celerium.Auvik, Celerium.DattoBCDR, Celerium.DattoRMM, Celerium.ITGlue,
 & Celerium.RocketCyber) which are imported with Celerium
+=======
+(Celerium.AutoTask, Celerium.Auvik, Celerium.DattoBCDR, Celerium.DattoEDR,
+Celerium.DattoRMM, Celerium.GitHub, Celerium.Inky, Celerium.ITGlue, Celerium.KQM,
+Celerium.MyITProcess, Celerium.RocketCyber, Celerium.SentinelOne, & Celerium.vPenTest) which are imported with Celerium
+>>>>>>> 2ddf64ea94a332de53a252eb8ebd156e30ca095c
 
 The name of a function is built from the HTTP method of the API call
     GET     -\> Get-*
@@ -64,8 +70,14 @@ Defines which API wrapper module to return commands from
 Default value: All
 
 Allowed values:
+<<<<<<< HEAD
 'All' or the name of a wrapper without Celerium., such as 'Auvik', 'DattoBCDR',
 'DattoRMM', 'ITGlue', or 'RocketCyber'
+=======
+'All' or the name of a wrapper without Celerium., such as 'AutoTask', 'Auvik', 'DattoBCDR',
+'DattoEDR', 'DattoRMM', 'GitHub', 'Inky', 'ITGlue', 'KQM', 'MyITProcess',
+'RocketCyber', 'SentinelOne', or 'vPenTest'
+>>>>>>> 2ddf64ea94a332de53a252eb8ebd156e30ca095c
 
 ```yaml
 Type: String

@@ -145,7 +145,10 @@ Try{
     $ModulePsd1 = Join-Path -Path $ModulePath -ChildPath "$ModuleName.psd1"
 
         if (Test-Path -Path $ModulePsd1 ) {
+<<<<<<< HEAD
             if ($PSEdition -eq 'Desktop') { $global:MaximumFunctionCount = 32768; $global:MaximumAliasCount = 32768 }
+=======
+>>>>>>> 2ddf64ea94a332de53a252eb8ebd156e30ca095c
             Import-Module -Name $ModulePsd1 -Force -Verbose:$false
             $Commands = Get-Command -Module $ModuleName -ErrorAction Stop | Where-Object {$_.CommandType -eq 'Function'} | Sort-Object Name
         }

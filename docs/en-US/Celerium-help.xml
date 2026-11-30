@@ -10,7 +10,11 @@
       </maml:description>
     </command:details>
     <maml:description>
+<<<<<<< HEAD
       <maml:para>The Get-CeleriumCommand cmdlet lists the functions that are exposed by the modules listed in the RequiredModules of the Celerium manifest (Celerium.Auvik, Celerium.DattoBCDR, Celerium.DattoRMM, Celerium.ITGlue, &amp; Celerium.RocketCyber) which are imported with Celerium</maml:para>
+=======
+      <maml:para>The Get-CeleriumCommand cmdlet lists the functions that are exposed by the modules listed in the RequiredModules of the Celerium manifest (Celerium.AutoTask, Celerium.Auvik, Celerium.DattoBCDR, Celerium.DattoEDR, Celerium.DattoRMM, Celerium.GitHub, Celerium.Inky, Celerium.ITGlue, Celerium.KQM, Celerium.MyITProcess, Celerium.RocketCyber, Celerium.SentinelOne, &amp; Celerium.vPenTest) which are imported with Celerium</maml:para>
+>>>>>>> 2ddf64ea94a332de53a252eb8ebd156e30ca095c
       <maml:para>The name of a function is built from the HTTP method of the API call     GET     -&gt; Get-*     POST    -&gt; New-*     PUT     -&gt; Set-*     PATCH   -&gt; Set-*     DELETE  -&gt; Remove-*</maml:para>
     </maml:description>
     <command:syntax>
@@ -21,7 +25,11 @@
           <maml:description>
             <maml:para>Defines which API wrapper module to return commands from</maml:para>
             <maml:para>Default value: All</maml:para>
+<<<<<<< HEAD
             <maml:para>Allowed values: 'All' or the name of a wrapper without Celerium., such as 'Auvik', 'DattoBCDR', 'DattoRMM', 'ITGlue', or 'RocketCyber'</maml:para>
+=======
+            <maml:para>Allowed values: 'All' or the name of a wrapper without Celerium., such as 'AutoTask', 'Auvik', 'DattoBCDR', 'DattoEDR', 'DattoRMM', 'GitHub', 'Inky', 'ITGlue', 'KQM', 'MyITProcess', 'RocketCyber', 'SentinelOne', or 'vPenTest'</maml:para>
+>>>>>>> 2ddf64ea94a332de53a252eb8ebd156e30ca095c
           </maml:description>
           <command:parameterValue required="true" variableLength="false">String</command:parameterValue>
           <dev:type>
@@ -75,7 +83,11 @@
         <maml:description>
           <maml:para>Defines which API wrapper module to return commands from</maml:para>
           <maml:para>Default value: All</maml:para>
+<<<<<<< HEAD
           <maml:para>Allowed values: 'All' or the name of a wrapper without Celerium., such as 'Auvik', 'DattoBCDR', 'DattoRMM', 'ITGlue', or 'RocketCyber'</maml:para>
+=======
+          <maml:para>Allowed values: 'All' or the name of a wrapper without Celerium., such as 'AutoTask', 'Auvik', 'DattoBCDR', 'DattoEDR', 'DattoRMM', 'GitHub', 'Inky', 'ITGlue', 'KQM', 'MyITProcess', 'RocketCyber', 'SentinelOne', or 'vPenTest'</maml:para>
+>>>>>>> 2ddf64ea94a332de53a252eb8ebd156e30ca095c
         </maml:description>
         <command:parameterValue required="true" variableLength="false">String</command:parameterValue>
         <dev:type>
@@ -241,7 +253,11 @@
         <maml:title>-------------------------- EXAMPLE 1 --------------------------</maml:title>
         <dev:code>Get-CeleriumDependency</dev:code>
         <dev:remarks>
+<<<<<<< HEAD
           <maml:para>Returns the Celerium.Auvik, Celerium.DattoBCDR, Celerium.DattoRMM, Celerium.ITGlue, &amp; Celerium.RocketCyber modules</maml:para>
+=======
+          <maml:para>Returns every module that is listed in the RequiredModules of the manifest, such as Celerium.Auvik, Celerium.DattoRMM, &amp; Celerium.ITGlue</maml:para>
+>>>>>>> 2ddf64ea94a332de53a252eb8ebd156e30ca095c
         </dev:remarks>
       </command:example>
       <command:example>

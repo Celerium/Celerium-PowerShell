@@ -191,12 +191,15 @@ param ([string]$Name, [string]$ModulesPath)
 
 $ErrorActionPreference = 'Stop'
 
+<<<<<<< HEAD
 # Windows PowerShell 5.1 stops at 4096 functions & aliases, the wrapper modules expose more than that together
 if ($PSEdition -eq 'Desktop') {
     $global:MaximumFunctionCount    = 32768
     $global:MaximumAliasCount       = 32768
 }
 
+=======
+>>>>>>> 2ddf64ea94a332de53a252eb8ebd156e30ca095c
 # PowerShell adds the user & shared module folders when it starts, only the downloaded modules & the built-in modules may be visible
 $env:PSModulePath = (@($ModulesPath, (Join-Path -Path $PSHOME -ChildPath 'Modules')) -join [IO.Path]::PathSeparator)
 

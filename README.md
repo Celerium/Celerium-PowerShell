@@ -91,6 +91,7 @@ Install-Module -Name Celerium
 - :information_source: The published module is also downloaded & imported every week on all of them by the [Gallery check workflow](https://github.com/Celerium/Celerium-PowerShell/blob/main/.github/workflows/gallery-check.yml), which also verifies that the `RequiredModules` are the latest versions in the PowerShell Gallery.
 - :information_source: If PowerShellGet is unavailable, you can manually download the *main* branch and place the latest version of *Celerium* from the build folder, together with the wrapper modules, into the *(default)* `C:\Program Files\WindowsPowerShell\Modules` folder.
 
+<<<<<<< HEAD
 - :warning: Windows PowerShell 5.1 only allows 4096 functions & aliases per session by default and the wrapper modules expose more than that together. Raise the limits before importing, PowerShell 7+ has no limit & does not need this. Add the two lines to your profile to make it permanent.
 
 ```posh
@@ -98,6 +99,9 @@ Install-Module -Name Celerium
 $MaximumFunctionCount = 32768
 $MaximumAliasCount    = 32768
 
+=======
+```posh
+>>>>>>> 2ddf64ea94a332de53a252eb8ebd156e30ca095c
 Import-Module -Name Celerium
 
 # Every wrapper is loaded

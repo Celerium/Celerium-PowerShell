@@ -108,6 +108,12 @@ param (
 
         $ApprovedVerbs = (Get-Verb).Verb
 
+<<<<<<< HEAD
+=======
+        # The verb that each HTTP method must use
+        $MethodVerbs = @{ GET = @('Get'); POST = @('New'); PUT = @('Set'); PATCH = @('Set'); DELETE = @('Remove') }
+
+>>>>>>> 2ddf64ea94a332de53a252eb8ebd156e30ca095c
     }
 
     AfterAll{
@@ -140,6 +146,23 @@ Describe "Testing the [ $BuildTarget ] version of [ $ModuleName ] with [ $Pester
             $Invalid | Should -BeNullOrEmpty -Because "[ $($Invalid -join ', ') ] should be [ Verb-${Prefix}Noun ]"
         }
 
+<<<<<<< HEAD
+=======
+        It "Every function of [ $RequiredName ] uses the verb of the HTTP method it calls" {
+            $Invalid = foreach ($Function in (Get-Module -Name $RequiredName).ExportedFunctions.Values) {
+
+                $Verb   = ($Function.Name -split '-')[0]
+                $Notes  = (Get-Help -Name $Function.Name -Full).alertSet.alert.Text -join "`n"
+
+                foreach ($Match in [regex]::Matches($Notes, '(?m)Endpoint\s*:\s*(?<Method>GET|POST|PUT|PATCH|DELETE)\b')) {
+                    if ($Verb -notin $MethodVerbs[$Match.Groups['Method'].Value]) { "$($Function.Name) uses $($Match.Groups['Method'].Value)" }
+                }
+
+            }
+            $Invalid | Should -BeNullOrEmpty -Because "[ $($Invalid -join ', ') ] should use the verb of the HTTP method"
+        }
+
+>>>>>>> 2ddf64ea94a332de53a252eb8ebd156e30ca095c
     }
 
     Context "[ $ModuleName ] functions" {
