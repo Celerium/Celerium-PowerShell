@@ -19,13 +19,14 @@ Please delete options that are not relevant.
 
 ## Checklist
 
-- [ ] I have reviewed the [Contributing](https://github.com/Celerium/Celerium-PowerShell/blob/master/.github/CONTRIBUTING.md) guide
+- [ ] I have reviewed the [Contributing](https://github.com/Celerium/Celerium-PowerShell/blob/main/.github/CONTRIBUTING.md) guide
 - [ ] I am pulling to the **main** branch
 - [ ] I have performed a self-review of my own code
 - [ ] I have commented my code, particularly in hard-to-understand areas
 - [ ] I have made corresponding changes to the documentation
 - [ ] I have added tests that prove my fix is effective or that my feature works
-- [ ] New and existing unit tests pass locally with my changes
+- [ ] I have run `./build/Install-Prerequisites.ps1` and the build & test scripts in the [Contributing](https://github.com/Celerium/Celerium-PowerShell/blob/main/.github/CONTRIBUTING.md) guide
+- [ ] New and existing unit tests pass locally with my changes (`./build/Invoke-PesterTests.ps1 -Version 1.0.0 -BuildTarget notBuilt`)
 
 ## How Has This Been Tested?
 

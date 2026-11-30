@@ -1,5 +1,8 @@
 blank_issues_enabled: true
 contact_links:
   - name: Project Documentation
-    url: https://celerium.github.io/Celerium/
+    url: https://celerium.github.io/Celerium-PowerShell/
     about: Read through the generated documentation
+  - name: Celerium PowerShell Modules
+    url: https://www.powershellgallery.com/profiles/Celerium
+    about: Browse every Celerium PowerShell wrapper module

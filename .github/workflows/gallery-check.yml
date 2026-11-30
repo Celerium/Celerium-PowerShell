@@ -1,0 +1,85 @@
+name: Gallery check
+
+# Weekly test that the published Celerium module can be downloaded & imported by a user
+#   - Windows PowerShell 5.1
+#   - PowerShell 7+ on Windows, Linux, & macOS
+#
+# build/Test-GalleryInstall.ps1 downloads the latest published Celerium module & every one of its RequiredModules
+# from the PowerShell Gallery into temporary folders, imports them in a clean PowerShell process, checks that the
+# RequiredModules are the latest published versions, & downloads & imports every wrapper on its own
+#
+# When a check fails an issue is opened (or commented on) so the failure is not missed
+# Run the workflow manually to check the gallery at any time
+
+on:
+  schedule:
+    - cron: '23 5 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: gallery-check
+  cancel-in-progress: false
+
+jobs:
+
+  gallery:
+    name: ${{ matrix.name }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 45
+
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: 'Windows PowerShell 5.1', os: windows-latest, shell: powershell,  id: windows-ps51 }
+          - { name: 'Windows PowerShell 7+',  os: windows-latest, shell: pwsh,        id: windows-pwsh }
+          - { name: 'Linux PowerShell 7+',    os: ubuntu-latest,  shell: pwsh,        id: linux-pwsh }
+          - { name: 'macOS PowerShell 7+',    os: macos-latest,   shell: pwsh,        id: macos-pwsh }
+
+    defaults:
+      run:
+        shell: ${{ matrix.shell }}
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Show PowerShell version
+        run: $PSVersionTable | Out-String
+
+      - name: Download & import the published modules
+        run: ./build/Test-GalleryInstall.ps1 -ResultPath ./gallery-results/${{ matrix.id }}.json -Verbose
+
+      - name: Upload the results
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: gallery-results-${{ matrix.id }}
+          path: gallery-results/*.json
+          if-no-files-found: warn
+
+  report:
+    name: Report failures
+    needs: gallery
+    if: failure() && github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+    steps:
+      - name: Open or update the issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          title="Weekly gallery check failed"
+          body="The weekly [Gallery check]($RUN_URL) could not download & import the published Celerium module or its RequiredModules. See the job summaries of the run for the failed checks."
+          number=$(gh issue list --state open --search "\"$title\" in:title" --json number,title --jq "map(select(.title == \"$title\")) | .[0].number // empty")
+          if [ -n "$number" ]; then
+            gh issue comment "$number" --body "The check failed again: $RUN_URL"
+          else
+            gh issue create --title "$title" --body "$body"
+          fi
