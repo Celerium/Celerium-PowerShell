@@ -12,7 +12,7 @@
     RootModule = 'Celerium.psm1'
 
     # Version number of this module.
-    ModuleVersion = '2.0.1'
+    ModuleVersion = '2.0.2'
 
     # ID used to uniquely identify this module
     GUID = 'c1b1c1e0-0ba5-4c69-bd92-393d69d10a62'
@@ -54,7 +54,7 @@
         @{ ModuleName = 'Celerium.Auvik';       ModuleVersion = '2.0.0'; Guid = 'c12d0f6b-e5fa-476f-b3cc-88bac180a278' },
         @{ ModuleName = 'Celerium.DattoBCDR';   ModuleVersion = '2.0.0'; Guid = 'c128e2d8-4d4c-48cc-8a9b-12457e57d1dd' },
         @{ ModuleName = 'Celerium.DattoEDR';    ModuleVersion = '1.0.0'; Guid = 'c121eb02-9d6a-4410-8fe6-007cb608f5a9' },
-        @{ ModuleName = 'Celerium.DattoRMM';    ModuleVersion = '2.0.0'; Guid = 'c1238a55-dc4c-4069-93b5-bab2d3690076' },
+        @{ ModuleName = 'Celerium.DattoRMM';    ModuleVersion = '2.1.0'; Guid = 'c1238a55-dc4c-4069-93b5-bab2d3690076' },
         @{ ModuleName = 'Celerium.GitHub';      ModuleVersion = '1.0.1'; Guid = 'c12e820a-225b-482d-962f-bc47f7717f90' },
         @{ ModuleName = 'Celerium.Inky';        ModuleVersion = '1.0.0'; Guid = 'c123060b-6714-42f8-ba52-7ca4eb994b2f' },
         @{ ModuleName = 'Celerium.ITGlue';      ModuleVersion = '2.1.0'; Guid = 'c12ef5cf-ecf9-4c9f-b9e1-fa2387fdc586' },
