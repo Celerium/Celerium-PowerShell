@@ -16,16 +16,16 @@ Gets the commands of the Celerium PowerShell wrapper modules
 ## SYNTAX
 
 ```powershell
-Get-CeleriumCommand [[-Api] <String>] [[-Name] <String[]>] [[-Verb] <String[]>]
- [-ProgressAction <ActionPreference>] [<CommonParameters>]
+Get-CeleriumCommand [[-Api] <String>] [[-Name] <String[]>] [[-Verb] <String[]>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
 The Get-CeleriumCommand cmdlet lists the functions that are exposed by the
 modules listed in the RequiredModules of the Celerium manifest
-(Celerium.AutoTask, Celerium.Auvik, Celerium.DattoBCDR, Celerium.DattoEDR,
-Celerium.DattoRMM, Celerium.GitHub, Celerium.Inky, Celerium.ITGlue, Celerium.KQM,
-Celerium.MyITProcess, Celerium.RocketCyber, Celerium.SentinelOne, & Celerium.vPenTest) which are imported with Celerium
+(Celerium.AutoTask, Celerium.Auvik, Celerium.DarkWebID, Celerium.DattoBCDR,
+Celerium.DattoEDR, Celerium.DattoRMM, Celerium.Duo, Celerium.GitHub, Celerium.Inky,
+Celerium.ITGlue, Celerium.KQM, Celerium.MyITProcess, Celerium.RocketCyber,
+Celerium.SentinelOne, Celerium.Shodan, & Celerium.vPenTest) which are imported with Celerium
 
 The name of a function is built from the HTTP method of the API call
     GET     -\> Get-*
@@ -108,21 +108,6 @@ Aliases:
 
 Required: False
 Position: 3
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

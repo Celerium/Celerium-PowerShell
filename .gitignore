@@ -5,3 +5,9 @@ TestResults.xml
 # Local secrets & configuration
 .env
 *.secret
+
+# Files moved aside by the build scripts (git history keeps the originals)
+build/Archive/
+
+# Built module (build\Invoke-ModuleBuild.ps1 output: build\Celerium.DattoRMM\<version>), it is not committed
+build/Celerium/

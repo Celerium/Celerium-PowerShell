@@ -60,9 +60,11 @@ The Celerium module installs & imports every PowerShell wrapper that is listed i
 | ---------------------- | ------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------- |
 | Celerium.AutoTask | PowerShell wrapper for the [Autotask API](https://autotask.net/help/developerhelp/Content/APIs/REST/REST_API_Home.htm) | [![PoshGallery_Version][PoshGallery_Version-shield-AutoTask]][PoshGallery_Version-url-AutoTask] | [GitHub Pages](https://celerium.github.io/Celerium.AutoTask/) |
 | Celerium.Auvik | PowerShell wrapper for the [Auvik API](https://auvikapi.us1.my.auvik.com/docs) | [![PoshGallery_Version][PoshGallery_Version-shield-Auvik]][PoshGallery_Version-url-Auvik] | [GitHub Pages](https://celerium.github.io/Celerium.Auvik/) |
+| Celerium.DarkWebID | PowerShell wrapper for the [Dark Web ID REST API](https://github.com/Celerium/Celerium.DarkWebID) | [![PoshGallery_Version][PoshGallery_Version-shield-DarkWebID]][PoshGallery_Version-url-DarkWebID] | [GitHub Pages](https://celerium.github.io/Celerium.DarkWebID/) |
 | Celerium.DattoBCDR | PowerShell wrapper for the [DattoBCDR API](https://celerium.github.io/Celerium.DattoBCDR/) | [![PoshGallery_Version][PoshGallery_Version-shield-DattoBCDR]][PoshGallery_Version-url-DattoBCDR] | [GitHub Pages](https://celerium.github.io/Celerium.DattoBCDR/) |
 | Celerium.DattoEDR | PowerShell wrapper for the [Datto EDR API](https://github.com/Celerium/Celerium.DattoEDR/blob/main/docs/DattoEDR-1.0.0.json) | [![PoshGallery_Version][PoshGallery_Version-shield-DattoEDR]][PoshGallery_Version-url-DattoEDR] | [GitHub Pages](https://celerium.github.io/Celerium.DattoEDR/) |
 | Celerium.DattoRMM | PowerShell wrapper for the [DattoRMM API](https://rmm.datto.com/help/en/Content/2SETUP/APIv2.htm) | [![PoshGallery_Version][PoshGallery_Version-shield-DattoRMM]][PoshGallery_Version-url-DattoRMM] | [GitHub Pages](https://celerium.github.io/Celerium.DattoRMM/) |
+| Celerium.Duo | PowerShell wrapper for the [Duo Admin API](https://duo.com/docs/adminapi) | [![PoshGallery_Version][PoshGallery_Version-shield-Duo]][PoshGallery_Version-url-Duo] | [GitHub Pages](https://celerium.github.io/Celerium.Duo/) |
 | Celerium.GitHub | PowerShell wrapper for the [GitHub API](https://docs.github.com/en/rest) | [![PoshGallery_Version][PoshGallery_Version-shield-GitHub]][PoshGallery_Version-url-GitHub] | [GitHub Pages](https://celerium.github.io/Celerium.GitHub/) |
 | Celerium.Inky | PowerShell wrapper for the [Inky API](https://docs.inkyphishfence.com/api) | [![PoshGallery_Version][PoshGallery_Version-shield-Inky]][PoshGallery_Version-url-Inky] | [GitHub Pages](https://celerium.github.io/Celerium.Inky/) |
 | Celerium.ITGlue | PowerShell wrapper for the [ITGlue API](https://api.itglue.com/developer) | [![PoshGallery_Version][PoshGallery_Version-shield-ITGlue]][PoshGallery_Version-url-ITGlue] | [GitHub Pages](https://celerium.github.io/Celerium.ITGlue/) |
@@ -70,6 +72,7 @@ The Celerium module installs & imports every PowerShell wrapper that is listed i
 | Celerium.MyITProcess | PowerShell wrapper for the [MyITProcess API](https://reporting.live.myitprocess.com/index.html) | [![PoshGallery_Version][PoshGallery_Version-shield-MyITProcess]][PoshGallery_Version-url-MyITProcess] | [GitHub Pages](https://celerium.github.io/Celerium.MyITProcess/) |
 | Celerium.RocketCyber | PowerShell wrapper for the [RocketCyber API](https://api-doc.rocketcyber.com/#intro) | [![PoshGallery_Version][PoshGallery_Version-shield-RocketCyber]][PoshGallery_Version-url-RocketCyber] | [GitHub Pages](https://celerium.github.io/Celerium.RocketCyber/) |
 | Celerium.SentinelOne | PowerShell wrapper for the [SentinelOne API](https://github.com/Celerium/Celerium.SentinelOne) | [![PoshGallery_Version][PoshGallery_Version-shield-SentinelOne]][PoshGallery_Version-url-SentinelOne] | [GitHub Pages](https://celerium.github.io/Celerium.SentinelOne/) |
+| Celerium.Shodan | PowerShell wrapper for the [Shodan REST API & InternetDB API](https://www.shodan.io/) | [![PoshGallery_Version][PoshGallery_Version-shield-Shodan]][PoshGallery_Version-url-Shodan] | [GitHub Pages](https://celerium.github.io/Celerium.Shodan/) |
 | Celerium.vPenTest | PowerShell wrapper for the [vPenTest API](https://app.vpentest.io/api/v3/docs) | [![PoshGallery_Version][PoshGallery_Version-shield-vPenTest]][PoshGallery_Version-url-vPenTest] | [GitHub Pages](https://celerium.github.io/Celerium.vPenTest/) |
 
 - :book: **Celerium** project documentation can be found on [Github Pages](https://celerium.github.io/Celerium-PowerShell/)
@@ -122,9 +125,11 @@ Each wrapper stores its own settings, follow the setup of the wrapper that you w
 
 - [Celerium.AutoTask](https://github.com/Celerium/Celerium.AutoTask#initial-setup)
 - [Celerium.Auvik](https://github.com/Celerium/Celerium.Auvik#initial-setup)
+- [Celerium.DarkWebID](https://github.com/Celerium/Celerium.DarkWebID#initial-setup)
 - [Celerium.DattoBCDR](https://github.com/Celerium/Celerium.DattoBCDR#initial-setup)
 - [Celerium.DattoEDR](https://github.com/Celerium/Celerium.DattoEDR#initial-setup)
 - [Celerium.DattoRMM](https://github.com/Celerium/Celerium.DattoRMM#initial-setup)
+- [Celerium.Duo](https://github.com/Celerium/Celerium.Duo#initial-setup)
 - [Celerium.GitHub](https://github.com/Celerium/Celerium.GitHub#initial-setup)
 - [Celerium.Inky](https://github.com/Celerium/Celerium.Inky#initial-setup)
 - [Celerium.ITGlue](https://github.com/Celerium/Celerium.ITGlue#initial-setup)
@@ -132,6 +137,7 @@ Each wrapper stores its own settings, follow the setup of the wrapper that you w
 - [Celerium.MyITProcess](https://github.com/Celerium/Celerium.MyITProcess#initial-setup)
 - [Celerium.RocketCyber](https://github.com/Celerium/Celerium.RocketCyber#initial-setup)
 - [Celerium.SentinelOne](https://github.com/Celerium/Celerium.SentinelOne#initial-setup)
+- [Celerium.Shodan](https://github.com/Celerium/Celerium.Shodan#initial-setup)
 - [Celerium.vPenTest](https://github.com/Celerium/Celerium.vPenTest#initial-setup)
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
@@ -251,12 +257,16 @@ Distributed under the MIT license. See [LICENSE](https://github.com/Celerium/Cel
 [PoshGallery_Version-url-AutoTask]:           https://www.powershellgallery.com/packages/Celerium.AutoTask
 [PoshGallery_Version-shield-Auvik]:           https://img.shields.io/powershellgallery/v/Celerium.Auvik?include_prereleases&style=for-the-badge
 [PoshGallery_Version-url-Auvik]:              https://www.powershellgallery.com/packages/Celerium.Auvik
+[PoshGallery_Version-shield-DarkWebID]:       https://img.shields.io/powershellgallery/v/Celerium.DarkWebID?include_prereleases&style=for-the-badge
+[PoshGallery_Version-url-DarkWebID]:          https://www.powershellgallery.com/packages/Celerium.DarkWebID
 [PoshGallery_Version-shield-DattoBCDR]:       https://img.shields.io/powershellgallery/v/Celerium.DattoBCDR?include_prereleases&style=for-the-badge
 [PoshGallery_Version-url-DattoBCDR]:          https://www.powershellgallery.com/packages/Celerium.DattoBCDR
 [PoshGallery_Version-shield-DattoEDR]:        https://img.shields.io/powershellgallery/v/Celerium.DattoEDR?include_prereleases&style=for-the-badge
 [PoshGallery_Version-url-DattoEDR]:           https://www.powershellgallery.com/packages/Celerium.DattoEDR
 [PoshGallery_Version-shield-DattoRMM]:        https://img.shields.io/powershellgallery/v/Celerium.DattoRMM?include_prereleases&style=for-the-badge
 [PoshGallery_Version-url-DattoRMM]:           https://www.powershellgallery.com/packages/Celerium.DattoRMM
+[PoshGallery_Version-shield-Duo]:             https://img.shields.io/powershellgallery/v/Celerium.Duo?include_prereleases&style=for-the-badge
+[PoshGallery_Version-url-Duo]:                https://www.powershellgallery.com/packages/Celerium.Duo
 [PoshGallery_Version-shield-GitHub]:          https://img.shields.io/powershellgallery/v/Celerium.GitHub?include_prereleases&style=for-the-badge
 [PoshGallery_Version-url-GitHub]:             https://www.powershellgallery.com/packages/Celerium.GitHub
 [PoshGallery_Version-shield-Inky]:            https://img.shields.io/powershellgallery/v/Celerium.Inky?include_prereleases&style=for-the-badge
@@ -271,6 +281,8 @@ Distributed under the MIT license. See [LICENSE](https://github.com/Celerium/Cel
 [PoshGallery_Version-url-RocketCyber]:        https://www.powershellgallery.com/packages/Celerium.RocketCyber
 [PoshGallery_Version-shield-SentinelOne]:     https://img.shields.io/powershellgallery/v/Celerium.SentinelOne?include_prereleases&style=for-the-badge
 [PoshGallery_Version-url-SentinelOne]:        https://www.powershellgallery.com/packages/Celerium.SentinelOne
+[PoshGallery_Version-shield-Shodan]:          https://img.shields.io/powershellgallery/v/Celerium.Shodan?include_prereleases&style=for-the-badge
+[PoshGallery_Version-url-Shodan]:             https://www.powershellgallery.com/packages/Celerium.Shodan
 [PoshGallery_Version-shield-vPenTest]:        https://img.shields.io/powershellgallery/v/Celerium.vPenTest?include_prereleases&style=for-the-badge
 [PoshGallery_Version-url-vPenTest]:           https://www.powershellgallery.com/packages/Celerium.vPenTest
 

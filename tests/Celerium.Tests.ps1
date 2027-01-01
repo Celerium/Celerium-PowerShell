@@ -84,9 +84,11 @@ param (
         $ExpectedModules = @(
             @{ Name = 'Celerium.AutoTask';      Guid = 'c12a74ed-2a5a-4ae3-9b41-991f996e15d6' }
             @{ Name = 'Celerium.Auvik';         Guid = 'c12d0f6b-e5fa-476f-b3cc-88bac180a278' }
+            @{ Name = 'Celerium.DarkWebID';     Guid = 'c124dc58-4b4a-4777-aaaa-8c4de69c37f6' }
             @{ Name = 'Celerium.DattoBCDR';     Guid = 'c128e2d8-4d4c-48cc-8a9b-12457e57d1dd' }
             @{ Name = 'Celerium.DattoEDR';      Guid = 'c121eb02-9d6a-4410-8fe6-007cb608f5a9' }
             @{ Name = 'Celerium.DattoRMM';      Guid = 'c1238a55-dc4c-4069-93b5-bab2d3690076' }
+            @{ Name = 'Celerium.Duo';           Guid = 'c1260018-2f77-4513-8b9a-0b27b23e7667' }
             @{ Name = 'Celerium.GitHub';        Guid = 'c12e820a-225b-482d-962f-bc47f7717f90' }
             @{ Name = 'Celerium.Inky';          Guid = 'c123060b-6714-42f8-ba52-7ca4eb994b2f' }
             @{ Name = 'Celerium.ITGlue';        Guid = 'c12ef5cf-ecf9-4c9f-b9e1-fa2387fdc586' }
@@ -94,6 +96,7 @@ param (
             @{ Name = 'Celerium.MyITProcess';   Guid = 'c126d9ca-1e95-4e43-8000-078d76c81f29' }
             @{ Name = 'Celerium.RocketCyber';   Guid = 'c120999c-013c-4aca-8d8b-43bbba7c9a40' }
             @{ Name = 'Celerium.SentinelOne';   Guid = 'c12f2a20-3350-46d5-ae20-68db5d56dcf2' }
+            @{ Name = 'Celerium.Shodan';        Guid = 'c122753e-dc28-4a04-8460-a79b8c340ff2' }
             @{ Name = 'Celerium.vPenTest';      Guid = 'c1280c28-87ca-4adc-a136-ed65064e6635' }
         )
     }
@@ -147,7 +150,7 @@ Describe "Testing the [ $BuildTarget ] version of [ $ModuleName ] with [ $Pester
         }
 
         It "Manifest [ GUID ] has valid data" {
-            $Module.GUID | Should -Be 'c1b1c1e0-0ba5-4c69-bd92-393d69d10a62'
+            $Module.GUID | Should -Be 'c1257291-5f3b-4de9-8c97-ece43de6f3ca'
         }
 
         It "Manifest [ Author ] has valid data" {

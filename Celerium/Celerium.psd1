@@ -12,10 +12,10 @@
     RootModule = 'Celerium.psm1'
 
     # Version number of this module.
-    ModuleVersion = '2.0.0'
+    ModuleVersion = '2.1.0'
 
     # ID used to uniquely identify this module
-    GUID = 'c1b1c1e0-0ba5-4c69-bd92-393d69d10a62'
+    GUID = 'c1257291-5f3b-4de9-8c97-ece43de6f3ca'
 
     # Author of this module
     Author = 'David Schulte'
@@ -24,7 +24,7 @@
     CompanyName = 'Celerium'
 
     # Description of the functionality provided by this module
-    Description = 'Celerium PowerShell - Installs & imports every Celerium PowerShell wrapper (AutoTask, Auvik, DattoBCDR, DattoEDR, DattoRMM, GitHub, Inky, ITGlue, KQM, MyITProcess, RocketCyber, SentinelOne, & vPenTest) so that every function of every wrapper is available after a single import. Supports Windows PowerShell 5.1 and PowerShell 7+ on Windows, Linux, & macOS'
+    Description = 'Celerium PowerShell - Installs & imports every Celerium PowerShell wrapper (AutoTask, Auvik, DarkWebID, DattoBCDR, DattoEDR, DattoRMM, Duo, GitHub, Inky, ITGlue, KQM, MyITProcess, RocketCyber, SentinelOne, Shodan, & vPenTest) so that every function of every wrapper is available after a single import. Supports Windows PowerShell 5.1 and PowerShell 7+ on Windows, Linux, & macOS'
 
     # Copyright information of this module
     Copyright = 'https://github.com/Celerium/Celerium-PowerShell/blob/main/LICENSE'
@@ -50,19 +50,22 @@
     # Modules that must be imported into the global environment prior to importing this module
     # The ModuleVersion of each module is updated automatically when a new version is released to the PowerShell Gallery
     RequiredModules = @(
-        @{ ModuleName = 'Celerium.AutoTask';    ModuleVersion = '2.0.0'; Guid = 'c12a74ed-2a5a-4ae3-9b41-991f996e15d6' },
+        @{ ModuleName = 'Celerium.AutoTask';    ModuleVersion = '2.1.0'; Guid = 'c12a74ed-2a5a-4ae3-9b41-991f996e15d6' },
         @{ ModuleName = 'Celerium.Auvik';       ModuleVersion = '2.0.0'; Guid = 'c12d0f6b-e5fa-476f-b3cc-88bac180a278' },
+        @{ ModuleName = 'Celerium.DarkWebID';   ModuleVersion = '1.0.0'; Guid = 'c124dc58-4b4a-4777-aaaa-8c4de69c37f6' },
         @{ ModuleName = 'Celerium.DattoBCDR';   ModuleVersion = '2.0.0'; Guid = 'c128e2d8-4d4c-48cc-8a9b-12457e57d1dd' },
         @{ ModuleName = 'Celerium.DattoEDR';    ModuleVersion = '1.0.0'; Guid = 'c121eb02-9d6a-4410-8fe6-007cb608f5a9' },
-        @{ ModuleName = 'Celerium.DattoRMM';    ModuleVersion = '2.0.0'; Guid = 'c1238a55-dc4c-4069-93b5-bab2d3690076' },
+        @{ ModuleName = 'Celerium.DattoRMM';    ModuleVersion = '2.1.0'; Guid = 'c1238a55-dc4c-4069-93b5-bab2d3690076' },
+        @{ ModuleName = 'Celerium.Duo';         ModuleVersion = '1.0.0'; Guid = 'c1260018-2f77-4513-8b9a-0b27b23e7667' },
         @{ ModuleName = 'Celerium.GitHub';      ModuleVersion = '1.0.1'; Guid = 'c12e820a-225b-482d-962f-bc47f7717f90' },
         @{ ModuleName = 'Celerium.Inky';        ModuleVersion = '1.0.0'; Guid = 'c123060b-6714-42f8-ba52-7ca4eb994b2f' },
-        @{ ModuleName = 'Celerium.ITGlue';      ModuleVersion = '2.0.0'; Guid = 'c12ef5cf-ecf9-4c9f-b9e1-fa2387fdc586' },
+        @{ ModuleName = 'Celerium.ITGlue';      ModuleVersion = '2.2.0'; Guid = 'c12ef5cf-ecf9-4c9f-b9e1-fa2387fdc586' },
         @{ ModuleName = 'Celerium.KQM';         ModuleVersion = '1.0.0'; Guid = 'c12789c3-8d8a-4e40-a1f1-7ba1fda4db69' },
         @{ ModuleName = 'Celerium.MyITProcess'; ModuleVersion = '1.0.0'; Guid = 'c126d9ca-1e95-4e43-8000-078d76c81f29' },
         @{ ModuleName = 'Celerium.RocketCyber'; ModuleVersion = '2.0.0'; Guid = 'c120999c-013c-4aca-8d8b-43bbba7c9a40' },
-        @{ ModuleName = 'Celerium.SentinelOne'; ModuleVersion = '1.0.0'; Guid = 'c12f2a20-3350-46d5-ae20-68db5d56dcf2' },
-        @{ ModuleName = 'Celerium.vPenTest';    ModuleVersion = '1.0.0'; Guid = 'c1280c28-87ca-4adc-a136-ed65064e6635' }
+        @{ ModuleName = 'Celerium.SentinelOne'; ModuleVersion = '1.1.0'; Guid = 'c12f2a20-3350-46d5-ae20-68db5d56dcf2' },
+        @{ ModuleName = 'Celerium.Shodan';      ModuleVersion = '1.0.0'; Guid = 'c122753e-dc28-4a04-8460-a79b8c340ff2' },
+        @{ ModuleName = 'Celerium.vPenTest';    ModuleVersion = '1.1.0'; Guid = 'c1280c28-87ca-4adc-a136-ed65064e6635' }
     )
 
     # Assemblies that must be loaded prior to importing this module
@@ -112,7 +115,7 @@
         PSData = @{
 
             # Tags applied to this module. These help with module discovery in online galleries.
-            Tags = @('Celerium', 'AutoTask', 'Auvik', 'DattoBCDR', 'DattoEDR', 'DattoRMM', 'GitHub', 'Inky', 'ITGlue', 'KQM', 'MyITProcess', 'RocketCyber', 'SentinelOne', 'vPenTest', 'Rollup', 'API', 'PowerShell', 'Windows', 'MacOS', 'Linux', 'PSEdition_Desktop', 'PSEdition_Core')
+            Tags = @('Celerium', 'AutoTask', 'Auvik', 'DarkWebID', 'DattoBCDR', 'DattoEDR', 'DattoRMM', 'Duo', 'GitHub', 'Inky', 'ITGlue', 'KQM', 'MyITProcess', 'RocketCyber', 'SentinelOne', 'Shodan', 'vPenTest', 'Rollup', 'API', 'PowerShell', 'Windows', 'MacOS', 'Linux', 'PSEdition_Desktop', 'PSEdition_Core')
 
             # A URL to the license for this module.
             LicenseUri = 'https://github.com/Celerium/Celerium-PowerShell/blob/main/LICENSE'
