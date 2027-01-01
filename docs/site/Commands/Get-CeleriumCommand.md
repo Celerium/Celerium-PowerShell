@@ -16,7 +16,8 @@ Gets the commands of the Celerium PowerShell wrapper modules
 ## SYNTAX
 
 ```powershell
-Get-CeleriumCommand [[-Api] <String>] [[-Name] <String[]>] [[-Verb] <String[]>] [<CommonParameters>]
+Get-CeleriumCommand [[-Api] <String>] [[-Name] <String[]>] [[-Verb] <String[]>]
+ [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -108,6 +109,21 @@ Aliases:
 
 Required: False
 Position: 3
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ProgressAction
+{{ Fill ProgressAction Description }}
+
+```yaml
+Type: ActionPreference
+Parameter Sets: (All)
+Aliases: proga
+
+Required: False
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

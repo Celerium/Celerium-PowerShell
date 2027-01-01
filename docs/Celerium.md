@@ -1,7 +1,7 @@
 ---
 parent: Home 
 Module Name: Celerium
-Module Guid: c1b1c1e0-0ba5-4c69-bd92-393d69d10a62 c1257291-5f3b-4de9-8c97-ece43de6f3ca
+Module Guid: c1257291-5f3b-4de9-8c97-ece43de6f3ca
 Download Help Link: https://celerium.github.io/Celerium-PowerShell/docs/cab
 Help Version: 1.0.0.0
 Locale: en-US
